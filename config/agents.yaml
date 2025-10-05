@@ -1,0 +1,30 @@
+# Agent Configuration
+# Configure LLM models for each agent
+# Supports OpenAI, Anthropic/Claude, and Ollama models
+
+agents:
+  orchestrator:
+    model: "ollama_chat/qwen3:8b"
+    base_url: "http://localhost:11434"
+
+  fda_treats_agent:
+    model: "ollama_chat/qwen3:8b"
+    base_url: "http://localhost:11434"
+
+  edge_finder_agent:
+    model: "ollama_chat/qwen3:8b"
+    base_url: "http://localhost:11434"
+
+# Examples for other providers:
+#
+# OpenAI:
+#   model: "openai/gpt-4o"
+#   # No base_url needed, uses OPENAI_API_KEY from environment
+#
+# Anthropic Claude:
+#   model: "anthropic/claude-3-5-sonnet-20240620"
+#   # No base_url needed, uses ANTHROPIC_API_KEY from environment
+#
+# Remote Ollama:
+#   model: "ollama/llama2"
+#   base_url: "http://your-ollama-server:11434"
